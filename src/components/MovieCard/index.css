@@ -1,0 +1,11 @@
+.movie-card {
+  width: 220px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.movie-poster {
+  width: 100%;
+  border-radius: 6px;
+}
