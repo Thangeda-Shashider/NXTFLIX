@@ -10,15 +10,16 @@ const Hero = ({ totalMovies }) => {
       }}
     >
       <div className="hero-overlay">
-        <h1>Discover your next favourite</h1>
+        <div className="hero-content">
+          <h1>Discover your next favourite</h1>
 
-        <p>
-          Browse {totalMovies} movies and build your Watch Later collection.
-        </p>
+          <p>
+            Browse {totalMovies}+ titles across every genre.
+            Add to Watch Later and pick up anytime.
+          </p>
 
-        <button className="hero-btn">
-          Explore Movies
-        </button>
+          
+        </div>
       </div>
     </section>
   );

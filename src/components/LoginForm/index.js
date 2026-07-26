@@ -44,7 +44,7 @@ const handleSubmit = async event => {
         <input
           id="email"
           type="email"
-          placeholder="Enter Email"
+          placeholder="Enter your email"
           value={email}
           onChange={event => setEmail(event.target.value)}
         />
@@ -56,7 +56,7 @@ const handleSubmit = async event => {
         <input
           id="password"
           type="password"
-          placeholder="Enter Password"
+          placeholder="Enter your password"
           value={password}
           onChange={event => setPassword(event.target.value)}
         />

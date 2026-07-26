@@ -1,19 +1,22 @@
 import LoginForm from "../../components/LoginForm";
+import "./index.css";
 
 const Login = () => {
   return (
     <div className="login-page">
-      <div>
-        <h1>NXTFLIX</h1>
+      <div className="login-left">
+        <h1 className="login-logo">NXTFLIX</h1>
 
-        <p>
+        <p className="login-description">
           Unlimited movies, shows and more.
           <br />
           Watch anywhere. Cancel anytime.
         </p>
       </div>
 
-      <LoginForm />
+      <div className="login-right">
+        <LoginForm />
+      </div>
     </div>
   );
 };

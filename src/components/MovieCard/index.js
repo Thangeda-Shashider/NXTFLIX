@@ -1,22 +1,45 @@
 import "./index.css";
+import { Link } from "react-router-dom";
 
-const MovieCard = ({ movie }) => {
+const MovieCard = ({
+  movie,
+  showRemoveButton = false,
+  onRemove,
+}) => {
+  const { title, poster, genre, year, rating } = movie;
+
   return (
-    <div className="movie-card">
-      <img
-        src={movie.poster}
-        alt={movie.title}
-        className="movie-poster"
-      />
+    <Link to={`/movies/${movie.id}`} className="movie-card-link">
+      <div className="movie-card">
+        <img
+          src={poster}
+          alt={title}
+          className="movie-poster"
+        />
 
-      <h3>{movie.title}</h3>
+        <div className="movie-info">
+          <h3 className="movie-title">{title}</h3>
 
-      <p>{movie.genre}</p>
+          <p className="movie-rating">⭐ {rating}</p>
 
-      <p>{movie.year}</p>
+          <p className="movie-meta">
+            {genre} • {year}
+          </p>
 
-      <p>⭐ {movie.rating}</p>
-    </div>
+          {showRemoveButton && (
+            <button
+              className="remove-btn"
+              onClick={(e) => {
+                e.preventDefault();
+                onRemove(movie.id);
+              }}
+            >
+              Remove
+            </button>
+          )}
+        </div>
+      </div>
+    </Link>
   );
 };
 

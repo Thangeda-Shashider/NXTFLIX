@@ -1,5 +1,65 @@
-.movies-container {
+.home-page {
+  min-height: 100vh;
+  background-color: #0b0b0b;
+}
+
+.home-content {
+  width: 90%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 40px 0 20px;
+}
+
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.marquee-track {
   display: flex;
-  flex-wrap: wrap;
   gap: 20px;
+  width: max-content;
+
+  animation: scrollLeft 35s linear infinite;
+}
+
+.marquee-track.reverse {
+  animation: scrollRight 35s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes scrollLeft {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scrollRight {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.movies-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
 }
