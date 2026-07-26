@@ -12,7 +12,7 @@ function App() {
       <Routes>
         <Route path="/login" element={<Login />} />
 
-        <Route path="/" element={<Home />} />
+       <Route path="/" element={<ProtectedRoute> <Home /> </ProtectedRoute>}/>
 
         <Route path="/movies/:id" element={<MovieDetails />} />
 
